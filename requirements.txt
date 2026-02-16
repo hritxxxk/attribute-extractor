@@ -1,0 +1,28 @@
+# --- Core API & Task Queue Frameworks ---
+fastapi
+uvicorn[standard]
+celery
+redis
+python-multipart
+
+# --- Database & Configuration ---
+sqlalchemy
+psycopg2-binary
+pydantic-settings
+python-dotenv
+
+# --- Cloud & AWS SDK ---
+boto3
+
+# PDF and Image Processing
+PyMuPDF
+Pillow
+
+# model
+ultralytics
+pandas
+numpy
+unidecode
+sentence-transformers
+google-cloud-aiplatform
+google-generativeai

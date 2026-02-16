@@ -1,0 +1,135 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE-specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Local configuration files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.production.local
+config.json
+secrets.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Process files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+.coverage
+*.coverage
+
+# Temporary folders
+tmp/
+temp/
+Thumbs.db
+
+# Environment variable files
+.envrc
+.env.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+iTunes_Control/
+Thumbs.db
+VolumeIcon.icns
+
+# Database files
+*.db
+*.db-journal
+
+# Sensitive files
+private.key
+private.pem
+id_rsa
+id_dsa
+*.key
+*.pem
+*.crt
+*.cert
+gcp-service-account.json
+
+# ML/AI specific
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+runs/
+weights/
+models/best.pt  # If this is a trained model, it might be too large for git
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Docker
+.dockerenv
+.dockercfg
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.hypothesis/
+
+# FastAPI/Swagger
+/swagger-ui/
+/redoc/
+
+# Custom project-specific ignores
+# Add any temporary files or folders created during processing
+temp_*/
+processed_files/
+output/
+uploads/
